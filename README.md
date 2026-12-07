@@ -1,11 +1,19 @@
-> **CultureReset fork of [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell).** OpenShell is the safe, private runtime for autonomous AI agents.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/NVIDIA/OpenShell).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[ai-openshell/openshell](https://github.com/ai-openshell/openshell)** (default branch `main`). Upstream describes itself as: OpenShell is the safe, private runtime for autonomous AI agents.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `eef8bec` (2026-09-28). Upstream `main` now has 714 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/ai-openshell/openshell).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `4e91247` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
